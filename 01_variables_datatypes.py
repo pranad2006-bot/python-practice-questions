@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+college = input("Enter college name: ")
+percentage = float(input("Enter percentage: "))
+branch = input("Enter branch: ")
+
+print("Student Name:", name)
+print("Age:", age)
+print("College:", college)
+print("Percentage:", percentage)
+print("Branch:", branch)
